@@ -44,15 +44,6 @@ The site is a single self-contained page: the photos are embedded in it, so ther
 
 Download `index.html` and open it in any modern browser. No build step or server is needed.
 
-## Updating the site
-
-Edit `index.html`, then commit it to the `main` branch. GitHub Pages republishes it within a minute or two (**Settings → Pages**, source: `main` / root).
-
-## Still to fill in
-
-- M2 · Table 7: the tuned frequency, the loop distance for a 10 mV rise, and the potentiometer setting
-- M3 · Table 5: the audio board's measured gain
-- M3 · Table 6: stations heard
 
 ## Team 4
 
